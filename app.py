@@ -195,6 +195,10 @@ def reset():
 HTML = r"""
 <!doctype html><html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b18">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="LIVE ARENA">
 <title>LIVE ARENA</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#090b18;color:#fff;font-family:Arial,sans-serif}
@@ -231,3 +235,4 @@ setInterval(refresh,1000);refresh();
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=int(os.getenv("PORT", "5000")), debug=False)
+    
