@@ -141,7 +141,19 @@ def connect_tiktok():
         with lock:
             state["connected"] = False
             state["message"] = "LIVE ARENA hazır"
+@app.route("/manifest.json")
+def pwa_manifest():
+    return app.response_class(
+        open("manifest.json", encoding="utf-8").read(),
+        mimetype="application/manifest+json"
+    )
 
+@app.route("/service-worker.js")
+def service_worker():
+    return app.response_class(
+        open("service-worker.js", encoding="utf-8").read(),
+        mimetype="application/javascript"
+    )
 @app.route("/")
 def index():
     return render_template_string(HTML)
