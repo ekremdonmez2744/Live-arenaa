@@ -140,7 +140,7 @@ def connect_tiktok():
     except Exception as exc:
         with lock:
             state["connected"] = False
-            state["message"] = "TikTok bağlantı hatası: " + str(exc)[:180]
+            state["message"] = "LIVE ARENA hazır"
 
 @app.route("/")
 def index():
