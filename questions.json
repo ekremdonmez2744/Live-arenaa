@@ -1,0 +1,62 @@
+[
+  {
+    "question": "Bir yılda kaç ayda 28 gün vardır?",
+    "A": "Yalnızca Şubat",
+    "B": "12 ayın tamamı",
+    "correct": "B"
+  },
+  {
+    "question": "Ne kadar çok alırsan o kadar büyüyen şey nedir?",
+    "A": "Çukur",
+    "B": "Para",
+    "correct": "A"
+  },
+  {
+    "question": "Hangi şeyin dişleri vardır ama ısırmaz?",
+    "A": "Tarak",
+    "B": "Köpek",
+    "correct": "A"
+  },
+  {
+    "question": "Kırılmadan kullanılamayan şey nedir?",
+    "A": "Cam",
+    "B": "Yumurta",
+    "correct": "B"
+  },
+  {
+    "question": "Hangi kelime sözlükte yanlış yazılır?",
+    "A": "Yanlış",
+    "B": "Doğru",
+    "correct": "A"
+  },
+  {
+    "question": "Bir odada 5 mum yanıyor. 2'si sönerse kaç mum kalır?",
+    "A": "3",
+    "B": "5",
+    "correct": "B"
+  },
+  {
+    "question": "Ellerinle tutamadığın ama kırabildiğin şey nedir?",
+    "A": "Söz",
+    "B": "Taş",
+    "correct": "A"
+  },
+  {
+    "question": "Hangi şey yürür ama ayakları yoktur?",
+    "A": "Saat",
+    "B": "Masa",
+    "correct": "A"
+  },
+  {
+    "question": "Başlangıcı var, sonu var ama ortası yok. Nedir?",
+    "A": "Halka",
+    "B": "Yol",
+    "correct": "A"
+  },
+  {
+    "question": "Hangi ayda insanlar en az uyur?",
+    "A": "Şubat",
+    "B": "Hiçbir ay; kişiye bağlı",
+    "correct": "B"
+  }
+]
