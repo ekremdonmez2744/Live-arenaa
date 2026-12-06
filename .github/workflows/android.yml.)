@@ -1,3 +1,4 @@
+
 name: LIVE ARENA Android APK
 
 on:
@@ -19,12 +20,15 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+          cache: gradle
 
       - name: Build Android APK
-        uses: gradle/gradle-build-action@v3
+        uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.9'
-          arguments: assembleDebug
+          gradle-version: '8.7'
+
+      - name: Build APK
+        run: gradle assembleDebug
 
       - name: Save APK
         uses: actions/upload-artifact@v4
