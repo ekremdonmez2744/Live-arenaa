@@ -199,6 +199,7 @@ HTML = r"""
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="LIVE ARENA">
+<link rel="manifest" href="/manifest.json">
 <title>LIVE ARENA</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#090b18;color:#fff;font-family:Arial,sans-serif}
