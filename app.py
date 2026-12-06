@@ -242,7 +242,11 @@ let r=s.leaderboard||[];document.getElementById('ranking').innerHTML=r.length?r.
 }catch(e){document.getElementById('status').textContent='Sunucuya bağlanılamadı.'}}
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 async function action(name){let pin=document.getElementById('pin').value;let res=await fetch('/api/'+name,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({pin})});let data=await res.json();alert(data.message||data.error);refresh();}
-setInterval(refresh,1000);refresh();
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/service-worker.js");
+  });
+}setInterval(refresh,1000);refresh();
 </script></body></html>
 """
 
