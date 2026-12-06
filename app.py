@@ -18,7 +18,7 @@ ADMIN_PIN = os.getenv("ADMIN_PIN", "change-me")
 QUESTION_SECONDS = int(os.getenv("QUESTION_SECONDS", "30"))
 POINTS_PER_CORRECT = int(os.getenv("POINTS_PER_CORRECT", "10"))
 
-app = Flask(__name__)
+app = Flask(__name__, static_folder=".", static_url_path="")
 lock = threading.RLock()
 state = {
     "running": False,
