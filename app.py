@@ -141,10 +141,6 @@ def connect_tiktok():
         with lock:
             state["connected"] = False
             state["message"] = "LIVE ARENA hazır"
-            @app.route("/<path:filename>")
-def uploaded_file(filename):
-    from flask import send_from_directory
-    return send_from_directory(APP_DIR, filename)
 @app.route("/manifest.json")
 def pwa_manifest():
     return app.response_class(
